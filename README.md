@@ -1,6 +1,6 @@
 <a href="https://github.com/yoruuuchan/create-blender-story-video/tree/main/examples/morpho"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/yoru-still.webp"><img src="assets/readme/yoru.webp" width="100%" alt="Yoru · Film &amp; code. A mechanical blue morpho opens its wings over a watch movement."></picture></a>
 
-[中文版](README.zh-CN.md) · [43 merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ayoruuuchan+-user%3Ayoruuuchan+merged%3A%3C%3D2026-12-24&type=pullrequests) · [Email me](mailto:yoruandakari@duck.com)
+[中文版](README.zh-CN.md) · [43 merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ayoruuuchan+-user%3Ayoruuuchan+merged%3A%3C%3D2026-12-24&type=pullrequests) · [Email me](#contact)
 
 **I'm Yoru. I fly FPV drones and build AI tools for creators.** Sometimes I sit down to edit a film and end up with a new repo.
 
@@ -50,6 +50,12 @@ Eight open source projects have merged my contributions. I fixed a jumping curso
 
 </details>
 
----
+### Contact
 
-Building AI tools for creators? **[I'd love to hear what your team is making next.](mailto:yoruandakari@duck.com)**
+Building AI tools for creators? **I'd love to hear what your team is making next.**
+
+[Open your email app](mailto:yoruandakari@duck.com) or copy my address below.
+
+```
+yoruandakari@duck.com
+```

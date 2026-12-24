@@ -1,6 +1,6 @@
 <a href="https://github.com/yoruuuchan/create-blender-story-video/tree/main/examples/morpho"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/yoru-still.webp"><img src="assets/readme/yoru.webp" width="100%" alt="Yoru · 影像与代码。机械蓝闪蝶在表芯上振翅，光掠过蓝绿色的鳞片。"></picture></a>
 
-[English](README.md) · [43 个 PR 已合并](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ayoruuuchan+-user%3Ayoruuuchan+merged%3A%3C%3D2026-12-24&type=pullrequests) · [写信给我](mailto:yoruandakari@duck.com)
+[English](README.md) · [43 个 PR 已合并](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ayoruuuchan+-user%3Ayoruuuchan+merged%3A%3C%3D2026-12-24&type=pullrequests) · [写信给我](#联系我)
 
 **我是 Yoru，飞穿越机、拍片，也做 AI 创作工具。** 我剪片有个毛病，剪着剪着，GitHub 上就多了个仓库。
 
@@ -50,6 +50,12 @@
 
 </details>
 
----
+### 联系我
 
-如果你们也在做创作工具，**[下一版，一起做？](mailto:yoruandakari@duck.com)**
+如果你们也在做创作工具，**下一版，一起做？**
+
+[打开邮件应用](mailto:yoruandakari@duck.com)，或者直接复制邮箱。
+
+```
+yoruandakari@duck.com
+```
