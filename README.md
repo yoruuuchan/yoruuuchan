@@ -1,60 +1,55 @@
-# yoru
+<a href="https://github.com/yoruuuchan/create-blender-story-video/tree/main/examples/morpho"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/yoru-still.webp"><img src="assets/readme/yoru.webp" width="100%" alt="Yoru · Film &amp; code. A mechanical blue morpho opens its wings over a watch movement."></picture></a>
 
-*[中文版](README.zh-CN.md)*
+[中文版](README.zh-CN.md) · [43 merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ayoruuuchan+-user%3Ayoruuuchan+merged%3A%3C%3D2026-12-24&type=pullrequests) · [Email me](mailto:yoruandakari@duck.com)
 
-I make content, and I build the AI tools I make it with. Started with cameras, drones, and DaVinci Resolve; now I build tools for creators — typesetting, video pipelines, design systems an agent can pick up and use — and the agent infrastructure underneath them, which has to survive contact with real devices and real workflows: phones, watches, Windows. I care less about demos than whether the thing still works after deployment, user input, and edge cases.
+**I'm Yoru. I fly FPV drones and build AI tools for creators.** Sometimes I sit down to edit a film and end up with a new repo.
 
-### selected work
+### Inside the butterfly
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/yoruuuchan/create-blender-story-video"><img src="assets/readme/blender-story-video.jpg" width="400" alt="A Poolcore still from the Blender Story Video demo: an empty tiled indoor pool"></a><br><sub><b>Blender Story Video</b> — one idea to a verified film</sub></td>
-<td width="50%"><a href="https://github.com/yoruuuchan/wechat-md-studio"><img src="assets/readme/reed.jpg" width="400" alt="Reed turning one Markdown draft into a WeChat article, Xiaohongshu cards and a long image"></a><br><sub><b>Reed 芦苇</b> — one Markdown, three finished formats</sub></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/yoruuuchan/yoru-design-systems"><img src="assets/readme/design-systems.jpg" width="400" alt="Four of the nine design systems: Aozora, KIHON, KUNLUN and PAPER"></a><br><sub><b>Yoru Design Systems</b> — nine systems an agent can pick up and use</sub></td>
-<td width="50%"><a href="https://github.com/yoruuuchan/davinci-ograf-templates"><img src="assets/readme/davinci-ograf-4up.gif" width="400" alt="Four OGraf templates looping in their own colours: a blue data dashboard, a pink neon title, an acid-green camera counter and a gold scoreboard"></a><br><sub><b>DaVinci OGraf Templates</b> — 118 cards you edit inside Resolve</sub></td>
-</tr>
-</table>
+Watch the hindwings. They move three frames after the forewings. [One Blender script](https://github.com/yoruuuchan/create-blender-story-video/blob/main/examples/morpho/morpho.py) builds the gears and all **20,170 scales** on the wings.
 
----
+I built [Blender Story Video](https://github.com/yoruuuchan/create-blender-story-video) so an AI agent can help me storyboard, render and edit a film. If the render stops overnight, it can pick up at the first missing frame.
 
-### creator tools
+I put together [119 motion graphics templates for DaVinci Resolve](https://github.com/yoruuuchan/davinci-ograf-templates) and used one to animate the scale counts.
 
-**[Blender Story Video](https://github.com/yoruuuchan/create-blender-story-video)** — An agent skill that takes one idea all the way to a verified 4K video: style-locked storyboard, Blender production, renders that survive interruptions, a read-only progress dashboard, and Resolve for the cut — frame count, encoding, and checksum checked before anything is called done.
+<details>
+<summary><b>See the model and the animated breakdown</b></summary>
 
-**[DaVinci OGraf Templates](https://github.com/yoruuuchan/davinci-ograf-templates)** — 118 OGraf motion-graphics cards for DaVinci Resolve 21: titles, kinetic type, charts, UI callouts and transitions. Import a card in the media pool, then edit text, colour, font preset and size in the Inspector; every card carries its own font files. [Card catalog](https://github.com/yoruuuchan/davinci-ograf-templates/blob/main/CATALOG.md).
+<p align="center"><a href="https://github.com/yoruuuchan/create-blender-story-video/tree/main/examples/morpho"><img src="assets/readme/clay.webp" width="49%" alt="The wing veins and openwork edges in a clay render"></a> <a href="https://github.com/yoruuuchan/create-blender-story-video/blob/main/examples/morpho/morpho.py"><img src="assets/readme/mechanism.webp" width="49%" alt="The ruby pivot, balance wheel and layers of individual scales"></a></p>
 
-**[芦苇 (Reed)](https://github.com/yoruuuchan/wechat-md-studio)** — One Markdown draft becomes a WeChat article, Xiaohongshu cards and a long image, plus interactive WeChat stories. An AI can edit the open article through MCP without owning the document. 227 themes, 3 written here and 224 ported with author and license kept. [Live](https://wechat.yoru-and-akari.dev).
+Each forewing has 6,577 scales. Each hindwing has 3,508. I put those four numbers into [my dot swarm template for DaVinci Resolve](https://github.com/yoruuuchan/davinci-ograf-templates/blob/main/CATALOG.md#chart-live-moves-dot-swarm).
 
-**[Yoru Design Systems](https://github.com/yoruuuchan/yoru-design-systems)** — Nine self-contained design systems, each one an installable Agent Skill: design guide, CSS tokens, components, and specimen cards for web, video, slides, and long-form content.
+<p align="center"><a href="https://github.com/yoruuuchan/davinci-ograf-templates/tree/main/templates/data/chart-live-moves-dot-swarm"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/morpho-en-still.webp"><img src="assets/readme/morpho-en.webp" width="560" alt="Each forewing has 6,577 scales and each hindwing has 3,508, giving 20,170 scales in total."></picture></a></p>
 
-**[Yoru Studio](https://github.com/yoruuuchan/yoru-studio-oss)** — A self-hosted execution studio for solo creators: projects, storyboards, field work, retrospectives, backups, and MCP-connected AI agents.
+[Blender project](https://github.com/yoruuuchan/create-blender-story-video/tree/main/examples/morpho) · [4K still](https://github.com/yoruuuchan/create-blender-story-video/blob/main/docs/images/morpho-4k.webp)
 
-**[LyricLens](https://github.com/yoruuuchan/LyricLens)** — Turns lyrics into language-learning cards while you listen. One product, three hosts: a NetEase Cloud Music plugin, a standalone Windows app, and a phone review PWA, with end-to-end encrypted sync between the last two.
+</details>
 
-**[BGM Search Cheatsheet](https://github.com/yoruuuchan/bgm-search-cheatsheet)** — Search phrases for free music libraries across 20 video scenarios (in Chinese). Library tags describe a feeling, not a use: `background music` finds filler, `soft ambient underscore` finds a usable bed.
+### From scouting to publishing
 
-### agent infrastructure
+<p align="center"><a href="https://github.com/yoruuuchan/cocodot"><img src="assets/readme/cocodot.webp" width="32%" alt="CocoDot maps in light and dark mode"></a> <a href="https://github.com/yoruuuchan/wechat-md-studio"><img src="assets/readme/reed.webp" width="32%" alt="Reed layouts for the same book club event"></a> <a href="https://github.com/yoruuuchan/yoru-design-systems"><img src="assets/readme/systems.webp" width="32%" alt="A music player built with the Mayonaka design system"></a></p>
 
-**[Claude Desktop Kill-Switch](https://github.com/yoruuuchan/claude-desktop-killswitch)** — Caught Claude Desktop connecting directly 25 times in 12 seconds when the proxy dropped. Fail-closed firewall rules, plus the six "fixes" that looked right and weren't.
+**[CocoDot](https://github.com/yoruuuchan/cocodot)** helps me scout a shoot. I drag the [sun compass](https://urbex.yoru-and-akari.dev/) slider to see where shadows will fall at sunset.
 
-**[Akari Pulse](https://github.com/yoruuuchan/akari-pulse)** — Reverse-engineered health data off a vivo WATCH GT. The official path won't export it, so: watch RPK → phone APK → own database → MCP.
+**[Reed](https://github.com/yoruuuchan/wechat-md-studio)** turns one draft into a WeChat article, Xiaohongshu cards and a long image. Give each its own edits. Everything you leave alone stays in sync with the draft. [Open Reed](https://wechat.yoru-and-akari.dev/)
 
-**[Listening Bridge](https://github.com/yoruuuchan/listening-bridge)** — Gives an AI fresh listening context from Android or Windows: active track, synced-lyrics context, and explicit playback controls over MCP.
+**[Yoru Design Systems](https://github.com/yoruuuchan/yoru-design-systems)** gives AI agents 10 design systems. I used Mayonaka for the music player and PAPER for this cover.
 
-**[chatgpt-mcp-connect](https://github.com/yoruuuchan/chatgpt-mcp-connect)** — Verified ways to get custom MCP servers into ChatGPT, including direct servers and runtime/aggregation setups.
+### In other people's repos
 
-**[is-ai-down](https://github.com/yoruuuchan/is-ai-down)** — "Is it just me?" One page. Status + reachability probes on Cloudflare. [Live](https://is-ai-down.yoru-and-akari.dev).
+Eight open source projects have merged my contributions. I fixed a jumping cursor in [Operit](https://github.com/AAswordman/Operit/pull/1155), helped [cli2api](https://github.com/caigee-cmd/cli2api/pull/577) workers recover from a failed startup check and added Simplified Chinese to an [Olympus camera file manager](https://github.com/dpolarov/olympus-view-and-delete/pull/46).
 
-### open source
+<details>
+<summary>More projects</summary>
 
-42 merged pull requests outside my own repositories, in 7 projects.
+- [Claude Kill Switch](https://github.com/yoruuuchan/claude-killswitch) sets up Windows firewall rules to keep Claude Desktop and Claude Code from connecting directly if the proxy drops.
+- [Akari Pulse](https://github.com/yoruuuchan/akari-pulse) brings data from a vivo WATCH GT into a self-hosted database that an AI can read.
+- [Listening Bridge](https://github.com/yoruuuchan/listening-bridge) shares the song and current lyric with an AI. [LyricLens](https://github.com/yoruuuchan/LyricLens) turns lyrics into flashcards.
+- [Yoru Studio](https://github.com/yoruuuchan/yoru-studio-oss) keeps track of storyboards and shoots. My [music search guide](https://github.com/yoruuuchan/bgm-search-cheatsheet) covers 20 editing scenarios.
+- [ChatGPT MCP Connect](https://github.com/yoruuuchan/chatgpt-mcp-connect) documents setups I've tried for connecting tools to ChatGPT. [is-ai-down](https://github.com/yoruuuchan/is-ai-down) checks service status and reachability.
 
-- **[Operit](https://github.com/AAswordman/Operit)** — Android AI agent · [21 merged PRs](https://github.com/AAswordman/Operit/pulls?q=is%3Apr+author%3Ayoruuuchan+is%3Amerged): model/provider integration, tool-call and history correctness, Compose/DSL state & timing, crash and UX fixes
-- **[cli2api](https://github.com/caigee-cmd/cli2api)** — multi-account API proxy for coding CLIs · [13 merged PRs](https://github.com/caigee-cmd/cli2api/pulls?q=is%3Apr+author%3Ayoruuuchan+is%3Amerged): provider adapters (including an experimental Huawei Cloud CodeArts one), earliest-expiry-first account scheduling, model catalog persistence with the gpt-6.2 lineup, worker recovery after a failed boot probe, tool-name preservation on streamed tool calls
-- **Smaller ones** — gzh-design-skill (WeChat clipboard serialization), open-kimi-ppt-skill (browser launch and download races, [#5](https://github.com/Binaryify/open-kimi-ppt-skill/pull/5) [#6](https://github.com/Binaryify/open-kimi-ppt-skill/pull/6)), awesome-ai-companion, H440-FPV frame
+</details>
 
 ---
 
-yoruandakari@duck.com
+Building AI tools for creators? **[I'd love to hear what your team is making next.](mailto:yoruandakari@duck.com)**

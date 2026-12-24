@@ -1,60 +1,55 @@
-# yoru
+<a href="https://github.com/yoruuuchan/create-blender-story-video/tree/main/examples/morpho"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/yoru-still.webp"><img src="assets/readme/yoru.webp" width="100%" alt="Yoru · 影像与代码。机械蓝闪蝶在表芯上振翅，光掠过蓝绿色的鳞片。"></picture></a>
 
-*[English](README.md)*
+[English](README.md) · [43 个 PR 已合并](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ayoruuuchan+-user%3Ayoruuuchan+merged%3A%3C%3D2026-12-24&type=pullrequests) · [写信给我](mailto:yoruandakari@duck.com)
 
-底子是拍片的——相机、穿越机、达芬奇。现在一边做内容，一边给自己做创作用的 AI 工具：排版、视频流水线、agent 拿来就能用的设计系统；还有托住它们的 Agent 基础设施，必须经得住真实设备、真实工作流折腾：手机、手表、Windows。比起 demo 漂不漂亮，我更在意它部署以后、遇到真实用户和边界情况以后还成不成立。
+**我是 Yoru，飞穿越机、拍片，也做 AI 创作工具。** 我剪片有个毛病，剪着剪着，GitHub 上就多了个仓库。
 
-### 精选作品
+### 拆开这只蓝闪蝶
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/yoruuuchan/create-blender-story-video"><img src="assets/readme/blender-story-video.jpg" width="400" alt="Blender Story Video 池核演示片的空泳池真实渲染帧"></a><br><sub><b>Blender Story Video</b> — 从一句创意到校验过的成片</sub></td>
-<td width="50%"><a href="https://github.com/yoruuuchan/wechat-md-studio"><img src="assets/readme/reed.jpg" width="400" alt="芦苇把一份 Markdown 排成公众号文章、小红书卡片和长图"></a><br><sub><b>芦苇 Reed</b> — 一份 Markdown，三种成品</sub></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/yoruuuchan/yoru-design-systems"><img src="assets/readme/design-systems.jpg" width="400" alt="九套设计系统中的四套：Aozora、KIHON、KUNLUN 和 PAPER"></a><br><sub><b>Yoru Design Systems</b> — 九套 agent 拿来就能用的设计系统</sub></td>
-<td width="50%"><a href="https://github.com/yoruuuchan/davinci-ograf-templates"><img src="assets/readme/davinci-ograf-4up.gif" width="400" alt="四张 OGraf 模板卡各自原生配色的循环动画：蓝色数据大屏、粉紫霓虹标题、荧光绿镜头克隆和黑金记分牌"></a><br><sub><b>达芬奇 OGraf 模板库</b> — 118 张动态图文卡，在检查器里改字改色</sub></td>
-</tr>
-</table>
+仔细看，后翅比前翅慢了三帧。翅膀上的 **20,170 枚鳞片**，连同底下的齿轮，都出自[同一个 Blender 脚本](https://github.com/yoruuuchan/create-blender-story-video/blob/main/examples/morpho/morpho.py)。
 
----
+我做了 [Blender Story Video](https://github.com/yoruuuchan/create-blender-story-video)，让 AI 跟我一起做分镜、渲染和剪辑。半夜渲染断了，早上能从缺的那一帧接着跑。
 
-### 创作工具
+我还整理了 [119 张达芬奇模板](https://github.com/yoruuuchan/davinci-ograf-templates)。这回挑了一张，把四片翅膀的鳞片数做成了动画。
 
-**[Blender Story Video](https://github.com/yoruuuchan/create-blender-story-video)** — 一个 Agent Skill，从一句创意一路推到校验过的 4K 成片：锁定风格的分镜、Blender 制作、能从断点恢复的渲染、只读进度监控、Resolve 剪辑——帧数、编码、校验和全过才算交付。
+<details>
+<summary><b>看白模、表芯和鳞片动画</b></summary>
 
-**[达芬奇 OGraf 模板库](https://github.com/yoruuuchan/davinci-ograf-templates)** — 118 张给 DaVinci Resolve 21 的动态图文卡：标题、文字动效、图表、界面标注、转场。媒体池导入后在检查器里改字、改色、换字体，每张卡自带字体文件。[图鉴](https://github.com/yoruuuchan/davinci-ograf-templates/blob/main/CATALOG.md)。
+<p align="center"><a href="https://github.com/yoruuuchan/create-blender-story-video/tree/main/examples/morpho"><img src="assets/readme/clay.webp" width="49%" alt="去掉材质后，翅脉和镂空的翼缘清晰可见"></a> <a href="https://github.com/yoruuuchan/create-blender-story-video/blob/main/examples/morpho/morpho.py"><img src="assets/readme/mechanism.webp" width="49%" alt="放大的摆轮、红宝石轴心和层层叠起的鳞片"></a></p>
 
-**[芦苇](https://github.com/yoruuuchan/wechat-md-studio)** — 一份 Markdown 排出公众号文章、小红书卡片和长图，还能做公众号交互动效。AI 可以通过 MCP 改你正在写的那篇，但拿不走这份文档。227 套主题，3 套自己写的，224 套移植过来并保留作者与 License。[在线](https://wechat.yoru-and-akari.dev)。
+每片前翅有 6,577 枚鳞片，每片后翅有 3,508 枚。[用同款点阵模板](https://github.com/yoruuuchan/davinci-ograf-templates/blob/main/CATALOG.md#chart-live-moves-dot-swarm)
 
-**[Yoru Design Systems](https://github.com/yoruuuchan/yoru-design-systems)** — 九套各自独立的设计系统，每一套都是可安装的 Agent Skill：设计指南、CSS tokens、组件和样张卡，覆盖网页、视频、幻灯片与长内容。
+<p align="center"><a href="https://github.com/yoruuuchan/davinci-ograf-templates/tree/main/templates/data/chart-live-moves-dot-swarm"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/morpho-zh-still.webp"><img src="assets/readme/morpho-zh.webp" width="560" alt="点阵展示四片翅膀的鳞片数量。每片前翅 6,577 枚，每片后翅 3,508 枚，合计 20,170 枚。"></picture></a></p>
 
-**[Yoru Studio](https://github.com/yoruuuchan/yoru-studio-oss)** — 给独立创作者用的自托管执行台：项目、分镜、外拍、复盘、备份，以及通过 MCP 接入的 AI agent。
+[查看 Blender 工程](https://github.com/yoruuuchan/create-blender-story-video/tree/main/examples/morpho) · [看 4K 静帧](https://github.com/yoruuuchan/create-blender-story-video/blob/main/docs/images/morpho-4k.webp)
 
-**[LyricLens](https://github.com/yoruuuchan/LyricLens)** — 边听歌边把歌词变成语言学习卡片。一个产品三个入口：网易云插件、独立 Windows 桌面版、手机复习 PWA，桌面端和手机之间端到端加密同步。
+</details>
 
-**[BGM 搜索关键词速查表](https://github.com/yoruuuchan/bgm-search-cheatsheet)** — 免费曲库的搜索黑话，覆盖 20 个视频场景。曲库标签标的是感觉不是用途：搜 `background music` 出来的是电子垃圾，搜 `soft ambient underscore` 才是能用的铺底。
+### 从外拍到发稿
 
-### Agent 基础设施
+<p align="center"><a href="https://github.com/yoruuuchan/cocodot"><img src="assets/readme/cocodot.webp" width="32%" alt="CocoDot 的日间和夜间地图"></a> <a href="https://github.com/yoruuuchan/wechat-md-studio"><img src="assets/readme/reed.webp" width="32%" alt="芦苇将一篇读书会回顾排成卡片和长图"></a> <a href="https://github.com/yoruuuchan/yoru-design-systems"><img src="assets/readme/systems.webp" width="32%" alt="Mayonaka 真夜中设计系统的音乐界面"></a></p>
 
-**[Claude Desktop Kill-Switch](https://github.com/yoruuuchan/claude-desktop-killswitch)** — 代理一挂，Claude Desktop 12 秒内直连了 25 次。这组防火墙规则让它 fail-closed，README 也记录了六种看上去对但实际没解决问题的做法。
+**[CocoDot](https://github.com/yoruuuchan/cocodot)**　出门踩点前，拖一拖[光影罗盘](https://urbex.yoru-and-akari.dev/)的时间轴，就能在地图上看到傍晚的光从哪边来、影子往哪儿落。
 
-**[Akari Pulse](https://github.com/yoruuuchan/akari-pulse)** — vivo WATCH GT 的健康数据官方不让导，就自己逆。手表 RPK → 手机 APK → 自建数据库 → MCP。
+**[芦苇 Reed](https://github.com/yoruuuchan/wechat-md-studio)**　同一篇稿子，公众号留全文，小红书只挑三个地点，长图换张封面。底稿改了，没单独动过的地方跟着改。[打开芦苇](https://wechat.yoru-and-akari.dev/)
 
-**[Listening Bridge](https://github.com/yoruuuchan/listening-bridge)** — 把 Android / Windows 当前播放会话交给 AI：正在听什么、同步歌词上下文，以及通过 MCP 提供明确的播放控制。
+**[Yoru Design Systems](https://github.com/yoruuuchan/yoru-design-systems)**　我把 10 套设计系统做成 AI 可以直接用的技能。上图的霓虹播放器用的是「真夜中」，这页的蝴蝶封面用的是 PAPER。
 
-**[chatgpt-mcp-connect](https://github.com/yoruuuchan/chatgpt-mcp-connect)** — 整理并验证把自定义 MCP server 接进 ChatGPT 的可行路径，覆盖直连和 runtime / aggregation 两类架构。
+### 在别人的仓库里
 
-**[is-ai-down](https://github.com/yoruuuchan/is-ai-down)** — “是我这边的问题吗？”一个页面说清楚。状态 + 可达性探测，跑在 Cloudflare 上。[在线](https://is-ai-down.yoru-and-akari.dev)。
+8 个开源项目合并过我的修改。我修过 [Operit](https://github.com/AAswordman/Operit/pull/1155) 删字时乱跳的光标，让 [cli2api](https://github.com/caigee-cmd/cli2api/pull/577) 的进程在启动检查失败后能恢复，还给 [Olympus 相机文件管理器](https://github.com/dpolarov/olympus-view-and-delete/pull/46) 加了简体中文。
 
-### 上游贡献
+<details>
+<summary>翻翻其他项目</summary>
 
-自己仓库以外的 7 个项目里，有 42 个已合并 PR。
+- [Claude Kill Switch](https://github.com/yoruuuchan/claude-killswitch) 在 Windows 上给 Claude Desktop 和 Claude Code 配置防火墙，防止代理中断时意外直连。
+- [Akari Pulse](https://github.com/yoruuuchan/akari-pulse) 把 vivo WATCH GT 的数据送到自己的数据库，供 AI 读取。
+- [Listening Bridge](https://github.com/yoruuuchan/listening-bridge) 让 AI 知道电脑或手机正在放哪首歌、唱到哪一句。[LyricLens](https://github.com/yoruuuchan/LyricLens) 把歌词变成复习卡。
+- [Yoru Studio](https://github.com/yoruuuchan/yoru-studio-oss) 帮我管分镜和外拍。[BGM 搜索速查表](https://github.com/yoruuuchan/bgm-search-cheatsheet) 收了 20 种剪辑场景的搜歌关键词。
+- [ChatGPT MCP Connect](https://github.com/yoruuuchan/chatgpt-mcp-connect) 记录我试过的工具接入方法。[is-ai-down](https://github.com/yoruuuchan/is-ai-down) 帮忙排查服务连不上的原因。
 
-- **[Operit](https://github.com/AAswordman/Operit)** — Android AI agent · [21 个已合并 PR](https://github.com/AAswordman/Operit/pulls?q=is%3Apr+author%3Ayoruuuchan+is%3Amerged)：模型 / Provider 接入、Tool Call 与历史消息正确性、Compose / DSL 状态与时序、崩溃和 UX 修复
-- **[cli2api](https://github.com/caigee-cmd/cli2api)** — 面向编码 CLI 的多账号 API 代理 · [13 个已合并 PR](https://github.com/caigee-cmd/cli2api/pulls?q=is%3Apr+author%3Ayoruuuchan+is%3Amerged)：Provider 适配（含实验性的华为云 CodeArts 接入）、同 Provider 最早过期优先的账号调度、模型目录持久化（含 gpt-6.2 系列接入）、boot probe 失败后的 worker 恢复、流式 tool call 中保留工具名
-- **零散的几个** — gzh-design-skill（公众号剪贴板序列化）、open-kimi-ppt-skill（浏览器启动与下载竞态，[#5](https://github.com/Binaryify/open-kimi-ppt-skill/pull/5) [#6](https://github.com/Binaryify/open-kimi-ppt-skill/pull/6)）、awesome-ai-companion、H440-FPV 机架
+</details>
 
 ---
 
-yoruandakari@duck.com
+如果你们也在做创作工具，**[下一版，一起做？](mailto:yoruandakari@duck.com)**
